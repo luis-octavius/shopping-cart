@@ -4,43 +4,77 @@
   border: 3px solid black;
   margin-top: 10px;
   display: flex;
+  align-items: center;
   gap: 10px;
   border-radius: 10px;
   font-family: var(--font-primary);
 }
 
-.shop-card img {
-  height: auto;
-  width: 150px;
-  object-fit: fill;
-  border-radius: 10px;
+.div-img {
+  height: 190px;
+  width: auto;
+  border-right: 5px solid black;
+}
+
+.div-img img {
+  height: 100%;
+  width: auto;
 }
 
 .text-card {
-  display: flex;
-  flex-direction: column;
-  justify-content: space-around;
   width: 100%;
-  font-size: 1.2rem;
+}
+
+.text-card h3 {
+  text-align: center;
+  font-size: 1.8rem;
+  font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 }
 
 .quantity-div {
   display: flex;
-  height: 30px;
+  justify-content: center;
+  height: 60px;
   align-items: center;
 }
 
-.number-div {
-  border: 2px solid black;
-  width: 30px;
-  text-align: center;
+.quantity-btn {
+  border: none;
+  background-color: var(--color-third);
+  color: white;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
 }
 
-.quantity-btn {
+.number-div {
   width: 30px;
+  font-weight: 400;
+  font-size: 20px;
+  text-align: center;
 }
 
 .price-tag {
   margin-left: 50px;
   text-align: center;
+}
+
+.button-div {
+  margin-right: 20px;
+}
+
+.remove-btn {
+  width: fit-content;
+  font-size: 1rem;
+  padding: 20px;
+  margin: auto;
+  border-radius: 20px;
+  border: none;
+  background-color: var(--color-third);
+  color: white;
+  box-shadow: 3px 3px 2px var(--color-fourth)
+}
+
+.remove-btn:hover {
+  cursor: pointer;
 }

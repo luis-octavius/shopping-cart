@@ -1,12 +1,13 @@
 .navbar {
   display: flex;
-  justify-content: space-between;
+  justify-content: space-around;
   gap: 10px;
   width: 100vw;
   height: 60px;
   font-family: var(--font-secondary);
-  background-color: var(--color-primary);
-  position: sticky;
+  background-color: white;
+  position: fixed;
+  z-index: 2;
 }
 
 .logo a {

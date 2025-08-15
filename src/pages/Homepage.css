@@ -7,6 +7,8 @@
 
 .shop-name {
   display: block;
+  line-height: 3rem;
+  font-family: 'Courier New', Courier, monospace;
   transition: opacity 1s ease-in-out linear;
 }
 
