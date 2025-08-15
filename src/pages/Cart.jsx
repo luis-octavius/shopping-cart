@@ -7,17 +7,20 @@ import { UserContext } from "../utils/UserContext";
 export default function Cart() {
   const data = useContext(UserContext);
   const [value, setValue] = useState(0);
-  const { products } = useStore();
+  const { products, count } = useStore();
 
   useEffect(() => {
     const values = products
       .map((index) => {
         const singleValue = handleProductPrice(index);
+        console.log(singleValue)
         return singleValue;
       })
       .reduce((acc, curr) => acc + curr, 0);
+    console.log("Values: ", values)
     setValue(values);
-  }, [products]);
+    console.log("Count: ", count)
+  }, [products, count]);
 
   const handleProductId = (id) => {
     return data[id - 1];

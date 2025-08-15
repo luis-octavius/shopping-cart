@@ -4,9 +4,9 @@ import useStore from "../utils/store";
 
 export default function ShopCard({ props }) {
   const [quantity, setQuantity] = useState(1);
-  const { increment, decrement } = useStore();
+  const { increment, decrement, count } = useStore();
 
-  useEffect(() => {}, [quantity]);
+  useEffect(() => {}, [quantity, count]);
 
   const handleQuantity = (sign) => {
     if (quantity == 1 && sign == "-") {
@@ -24,7 +24,9 @@ export default function ShopCard({ props }) {
 
   return (
     <div className="shop-card shadow">
-      <img src={props.image} />
+    <div>
+      <img className="div-img" src={props.image} />
+    </div>
       <div className="text-card">
         <h3>{props.title}</h3>
         <div className="quantity-div">
@@ -52,7 +54,9 @@ export default function ShopCard({ props }) {
           </div>
         </div>
       </div>
-      <button class>Remove</button>
+      <div className="button-div">
+        <button className="remove-btn">Remove</button>
+      </div>
     </div>
   );
 }

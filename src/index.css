@@ -3,7 +3,7 @@
 :root {
   --font-primary: "Comic-relief", system-ui;
   --font-secondary: "Inter", sans-serif;
-  --color-primary: rgb(242, 239, 231);
+  --color-primary: rgb(90, 234, 196);
   --color-secondary: rgb(154, 203, 208);
   --color-third: rgb(72, 166, 167);
   --color-fourth: rgb(0, 106, 113);
@@ -14,7 +14,7 @@
 body {
   width: 100%;
   margin: 0;
-  background-color: aliceblue;
+  background-color: black;
 }
 
 .shadow {

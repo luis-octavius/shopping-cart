@@ -1,13 +1,16 @@
 .home-name {
   display: block;
   text-align: center;
-  font-family: var(--font-primary);
+  font-family: var(--font-secondary);
+  color: white;
   font-size: 5rem;
+  margin: 100px 0 100px 0;
 }
 
 .shop-name {
   display: block;
   line-height: 3rem;
+  color: red;
   font-family: 'Courier New', Courier, monospace;
   transition: opacity 1s ease-in-out linear;
 }

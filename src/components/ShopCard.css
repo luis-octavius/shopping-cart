@@ -1,24 +1,26 @@
 .shop-card {
   width: 700px;
   height: 200px;
-  border: 3px solid black;
   margin-top: 10px;
   display: flex;
   align-items: center;
   gap: 10px;
   border-radius: 10px;
   font-family: var(--font-primary);
+  border: 5px solid var(--color-fourth);
+  color: white;
 }
 
 .div-img {
-  height: 190px;
-  width: auto;
-  border-right: 5px solid black;
+  height: 198px;
+  width: 170px;
+  padding: 10px;
 }
 
 .div-img img {
   height: 100%;
   width: auto;
+  padding: 10px;
 }
 
 .text-card {
@@ -61,6 +63,10 @@
 
 .button-div {
   margin-right: 20px;
+}
+
+.value {
+  color: white;
 }
 
 .remove-btn {
