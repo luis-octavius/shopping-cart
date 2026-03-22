@@ -3,18 +3,18 @@
 }
 
 .slideshow-container {
-  max-width: 1000px;
+  max-width: 760px;
   height: auto;
   position: relative;
   margin: auto;
 }
 
 .mySlides img {
-  aspect-ratio: 16 / 9;
+  aspect-ratio: 16 / 10;
   object-fit: cover;
   width: 100%;
   height: auto;
-  border-radius: 10px;
+  border-radius: 14px;
 }
 
 .prev,
@@ -24,18 +24,22 @@
   top: 50%;
   width: auto;
   margin-top: -22px;
-  padding: 16px;
+  padding: 10px 12px;
   color: white;
   font-weight: bold;
-  font-size: 18px;
-  transition: 0.6 ease;
-  border-radius: 0 3px 3px 0;
+  font-size: 16px;
+  transition: 0.25s ease;
+  border-radius: 10px;
   user-select: none;
+  background-color: rgba(15, 23, 42, 0.45);
 }
 
 .next {
-  right: 0;
-  border-radius: 3px 0 0 3px;
+  right: 8px;
+}
+
+.prev {
+  left: 8px;
 }
 
 .prev:hover,
@@ -54,30 +58,30 @@
 }
 
 .numbertext {
-  color: #f2f2f2;
-  font-size: 1.2rem;
+  color: #e2e8f0;
+  font-size: 0.9rem;
   font-family: var(--font-secondary);
-  /* padding: 8px 12px; */
   position: absolute;
-  bottom: 8px;
+  bottom: 10px;
   width: 100%;
   text-align: center;
 }
 
 .dot {
   cursor: pointer;
-  height: 15px;
-  width: 15px;
-  margin: 0 2px;
-  background-color: #bbb;
+  height: 10px;
+  width: 10px;
+  margin: 0 3px;
+  background-color: #94a3b8;
   border-radius: 50%;
   display: inline-block;
-  transition: background-color 0.6s ease;
+  transition: transform 0.2s ease, background-color 0.2s ease;
 }
 
 .active,
 .dot:hover {
-  background-color: #717171;
+  background-color: #0ea5e9;
+  transform: scale(1.1);
 }
 
 .fade {

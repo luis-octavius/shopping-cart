@@ -9,20 +9,9 @@ const routes = [
     path: "/",
     element: <App />,
     errorElement: <ErrorPage />,
-    loader: async () => {
-      try {
-        const response = await fetch("https://fakestoreapi.com/products");
-        if (response.status == 200) {
-          return response.json();
-        }
-      } catch (err) {
-        console.error(err.message);
-      }
-    },
     children: [
       {
         index: true,
-        path: "/home",
         element: <HomePage />,
         errorElement: <ErrorPage />,
       },
