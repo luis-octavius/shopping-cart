@@ -1,30 +1,122 @@
-# Shopping SPA
+# Shoppex
 
-[![The Odin Project](https://img.shields.io/badge/The%20Odin%20Project-A9792B?logo=theodinproject&logoColor=fff)](#)
+Aplicação SPA de e-commerce construída com React, TypeScript, React Router, Zustand e Tailwind CSS.
 
----
+- Experiência moderna de catálogo e carrinho
+- Gerenciamento de estado global para itens do carrinho
+- Navegação por rotas e interface responsiva
+- Organização com componentes reutilizáveis
 
-Esse [projeto](https://www.theodinproject.com/lessons/node-path-react-new-shopping-cart) foi desenvolvido como requisito para o curso The Odin Project (JavaScript Path). A ideia era criar uma SPA que tivesse pelo menos duas rotas: 1) Para o catálogo de items da loja; 2) Para o carrinho. Seria preciso que as duas rotas compartilhassem informações e que todo item adicionado no carrinho pelo catálogo correspondesse aos items que estão na página do carrinho.
+## Demo do fluxo
 
-## Tecnologias
+- Home moderna com destaque para categorias
+- Catálogo com filtro por categoria
+- Modal de produto com descrição completa
+- Carrinho com agrupamento por item, controle de quantidade e resumo de pedido
 
-[![React](https://img.shields.io/badge/React-%2320232a.svg?logo=react&logoColor=%2361DAFB)](#)
-[![React Router](https://img.shields.io/badge/React_Router-CA4245?logo=react-router&logoColor=white)](#)
-[![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=fff)](#)
-[![Vitest](https://img.shields.io/badge/Vitest-6E9F18?logo=vitest&logoColor=fff)](#)
+## Stack
 
-## Instalação
+- React 19
+- TypeScript
+- Vite
+- React Router
+- Zustand
+- Tailwind CSS v4
+- Vitest + Testing Library
 
-```bash
-git clone git@github.com:luis-octavius/shopping-cart.git
+## Rotas
 
-cd shopping-cart
+- /: Homepage
+- /shop: catálogo com filtro por categoria
+- /cart: carrinho com resumo de pedido
 
-npm install
+## Funcionalidades principais
 
-npm run build
+- Busca de produtos em https://fakestoreapi.com/products
+- Estado global de carrinho com:
+	- contador total de itens
+	- lista de ids adicionados
+	- adição, remoção unitária e remoção total por produto
+- Modal de detalhes do produto com:
+	- descrição completa
+	- fechamento por clique externo e tecla Escape
+- Filtro por categoria na página de loja
+- Cartões e layout responsivos com Tailwind
 
-npm run dev
-```
+## Como rodar localmente
+
+Pré-requisitos:
+
+- Node.js 20+
+- npm 10+
+
+Passos:
+
+1. Clone o repositório
+2. Instale as dependências
+3. Inicie o servidor de desenvolvimento
+
+Comandos:
+
+- npm install
+- npm run dev
+
+Aplicação em desenvolvimento:
+
+- http://localhost:5173
+
+## Scripts disponíveis
+
+- npm run dev: inicia o servidor Vite em modo desenvolvimento
+- npm run build: gera build de produção
+- npm run preview: sobe preview local do build
+- npm run lint: executa lint do projeto
+- npm run test: executa testes com Vitest
+
+## Estrutura do projeto
+
+- src/components: componentes visuais e reutilizáveis
+- src/pages: páginas por rota
+- src/routes: definição das rotas da aplicação
+- src/utils/store.ts: estado global com Zustand
+- src/types: tipagens TypeScript de domínio
+
+## Estado global
+
+O estado do carrinho fica centralizado em src/utils/store.ts.
+
+Principais responsabilidades:
+
+- fetchData para carregar catálogo
+- gerenciamento de loading e error
+- ações de carrinho: addProduct, removeSingleProduct, removeAllByProduct
+- contador global sincronizado com navegação e carrinho
+
+## Testes
+
+Para executar a suíte:
+
+- npm run test
+
+## Build de produção
+
+Para validar build:
+
+- npm run build
+
+Para visualizar o build localmente:
+
+- npm run preview
+
+## Melhorias futuras sugeridas
+
+- Persistência do carrinho em localStorage
+- Busca textual e ordenação no catálogo
+- Testes cobrindo filtro de categorias e modal
+- Integração de checkout com backend real
+
+## Licença
+
+Uso educacional e portfólio.
 
 
