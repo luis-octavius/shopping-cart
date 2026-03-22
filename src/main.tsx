@@ -5,6 +5,6 @@ import { createBrowserRouter, RouterProvider } from "react-router";
 
 const router = createBrowserRouter(routes);
 
-createRoot(document.getElementById("root")).render(
+createRoot((document.getElementById("root") as HTMLElement)).render(
   <RouterProvider router={router} />,
 );
